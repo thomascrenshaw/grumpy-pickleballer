@@ -28,6 +28,7 @@
      That's all. The hub strip, the tile badges, the What's New page and
      "since your last visit" are all built from this list. */
   var UPDATES = [
+    ["round-robin",          "2026-12-12", "updated", "Strong players stop meeting every round, and in the fast game two Strong can team up against two Steady."],
     ["round-robin",          "2026-12-06", "updated", "Late arrivals: rounds you missed count as sit-outs, so you don't sit again until everyone else has."],
     ["team-match",           "2026-11-12", "new",     "Team Match: two teams of four, every pairing plays the other team, and a tie comes down to singles."],
     ["round-robin",          "2026-11-11", "updated", "Keep score: points for, against and +/− for the night, plus the closest game and the longest round."],
