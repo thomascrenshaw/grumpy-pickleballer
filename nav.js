@@ -8,7 +8,7 @@
     { id: "before-you-play", name: "Before you play", pages: [
       ["warmup", "Dynamic Warm-Up"], ["knee-foot-routine", "Knee & Foot Routine"] ] },
     { id: "tools", name: "Tools", pages: [
-      ["round-robin", "Round Robin"], ["team-match", "Team Match"] ] },
+      ["round-robin", "Round Robin"], ["team-match", "Team Match"], ["stats", "Stats & GruPR"] ] },
     { id: "positioning", name: "Positioning", pages: [
       ["positioning-basics", "Positioning Basics"], ["strategy-the-rope", "The Rope"], ["strategy-the-reset", "The Reset"] ] },
     { id: "playing-the-game", name: "Playing the game", pages: [
@@ -28,6 +28,7 @@
      That's all. The hub strip, the tile badges, the What's New page and
      "since your last visit" are all built from this list. */
   var UPDATES = [
+    ["stats",                "2026-12-18", "new",     "Stats & GruPR: save a night from Round Robin and see each player's rating, per group, over time."],
     ["round-robin",          "2026-12-12", "updated", "Strong players stop meeting every round, and in the fast game two Strong can team up against two Steady."],
     ["round-robin",          "2026-12-06", "updated", "Late arrivals: rounds you missed count as sit-outs, so you don't sit again until everyone else has."],
     ["team-match",           "2026-11-12", "new",     "Team Match: two teams of four, every pairing plays the other team, and a tie comes down to singles."],
